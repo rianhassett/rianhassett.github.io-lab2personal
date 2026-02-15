@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Guess the Number</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Guess the Number Game</h1>
+            <p>Can you guess the number between 1 and 99?</p>
+        </header>
+
+        <div class="stats-section">
+            <div class="stat-box wins">
+                <p class="stat-label">Games Won</p>
+                <p class="stat-value" id="gamesWon">0</p>
+            </div>
+            <div class="stat-box losses">
+                <p class="stat-label">Games Lost</p>
+                <p class="stat-value" id="gamesLost">0</p>
+            </div>
+        </div>
+
+        <div class="game-section">
+            <p class="attempts-info">Attempts remaining: <span id="attemptsRemaining">7</span> / 7</p>
+            
+            <form id="guessForm">
+                <label for="playerGuess">Enter your guess:</label>
+                <input type="number" id="playerGuess" min="1" max="99" placeholder="1-99" required>
+                <button type="submit" id="guessBtn">Guess</button>
+                <button type="button" id="resetBtn" style="display: none;">Reset Game</button>
+            </form>
+
+            <div id="feedback" class="feedback"></div>
+
+            <div class="guesses-section">
+                <p class="guesses-label">Your guesses:</p>
+                <p id="guessesList" class="guesses-list"></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
